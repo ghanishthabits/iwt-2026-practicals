@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        div{
+            height:100px;
+            width:100px;
+            border-radius: 50px;
+            background-color: aqua;
+            animation-name: animate;
+            animation-duration: 10s;
+            animation-timing-function: linear;
+            animation-delay: 3s ;
+            animation-fill-mode: forwards;
+        position: relative;
+        }
+            @keyframes animate{
+                0%{
+                    top:0px;
+                    left:0px;
+            
+                }
+                25%{
+                    top:300px;
+                    left:200px;
+        
+                }
+                50%{
+                top:400px;
+                left:300px;
+                }
+                75%{
+                    top:0px;
+                    left:700px;
+                }
+                100%{
+                    top:200px;
+                    left:500px;
+                }
+            }
+        
+    </style>
+</head>
+<body>
+    <div>1</div>
+</body>
+</html>

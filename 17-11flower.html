@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: white;
+}
+
+.flower{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    animation: ghoomna 8s linear infinite;
+}
+
+/* Petal ko ghumane ke liye bahar wala dabba */
+.p1{ transform: rotate(0deg); }
+.p2{ transform: rotate(90deg); }
+.p3{ transform: rotate(180deg); }
+.p4{ transform: rotate(270deg); }
+
+.p1, .p2, .p3, .p4{
+    position: absolute;
+    width: 200px;
+    height: 200px;
+}
+
+.petal{
+    position: absolute;
+    width: 80px;
+    height: 110px;
+    background-color: #ffc0cb;
+    border-radius: 50%;
+    left: 60px;
+    top: 0px;
+    transform-origin: bottom center;
+    /* Yahi wali line pattiyo ko hilayegi */
+    animation: khulna-band 2s ease-in-out infinite alternate;
+}
+
+.center{
+    position: absolute;
+    width: 60px;
+    height: 60px;
+    background-color: yellow;
+    border-radius: 50%;
+    left: 70px;
+    top: 70px;
+    z-index: 10;
+    border: 2px solid #e6e600;
+    animation: dhadakna 2s ease-in-out infinite alternate;
+}
+
+/* 1. Pattiya aage-peeche hongi */
+@keyframes khulna-band{
+    0%{ transform: scale(1) translateY(0px); }
+    100%{ transform: scale(1.15) translateY(-8px); }
+}
+
+/* 2. Beech wala gola halka phulega */
+@keyframes dhadakna{
+    0%{ transform: scale(1); }
+    100%{ transform: scale(1.15); }
+}
+
+/* 3. Poora phool dheere-dheere ghumega */
+@keyframes ghoomna{
+    0%{ transform: rotate(0deg); }
+    100%{ transform: rotate(360deg); }
+}
+</style>
+</head>
+<body>
+
+<div class="flower">
+    <div class="p1"><div class="petal"></div></div>
+    <div class="p2"><div class="petal"></div></div>
+    <div class="p3"><div class="petal"></div></div>
+    <div class="p4"><div class="petal"></div></div>
+    <div class="center"></div>
+</div>
+
+</body>
+</html>

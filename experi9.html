@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal</title>
+<style>
+body{font-family:Arial,sans-serif;margin:26px;color:#20334d}
+nav a{margin-right:14px}section{padding:16px;margin:14px 0;background:#f2f6fb;border-radius:10px}
+button{padding:9px 14px;background:#176b87;color:white;border:0;border-radius:5px;
+cursor:pointer}input{padding:8px}</style>
+</head>
+<body>
+    <header>
+    <h1>Student Portal</h1>
+</header><nav><a href="#dashboard">Dashboard</a>
+    <a href="#feedback">Feedback</a></nav>
+    <main>
+<section id="dashboard">
+    <h2>Welcome, Student</h2>
+    <p>Check notices and submit your feedback below.</p>
+    <button type="button" onclick="showNotice()">View Notice</button>
+    <p id="notice" aria-live="polite"></p>
+</section>
+<section id="feedback">
+    <h2>Feedback Form</h2>
+    <form onsubmit="sendFeedback(event)">
+        <label for="feedbackText">Your feedback:</label>
+         <input id="feedbackText" required>
+         <button type="submit">Send</button></form>
+         <p id="message" aria-live="polite"></p>
+        </section>
+</main>
+<script>function showNotice()
+{document.getElementById('notice').textContent='No new notices today.';} 
+function sendFeedback(event){event.preventDefault();document.getElementById('message').
+textContent='Thank you for your feedback!';}</script>
+</body>
+</html>

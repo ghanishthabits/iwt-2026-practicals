@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+div{
+    height:100px;
+    width:100px;
+    background-color:yellow;
+    border:2px solid green;
+    animation-name: animation2;
+    animation-duration:5s;
+   animation-delay:2s;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count:3;
+    animation-direction: reverse;
+
+
+/*we can use the below line instaed of upper line. this is short hand property of this  */
+   /* animation:animation1 5s linear 2s reverse 3;*/
+}
+/*@keyframes animation1{
+    from{
+background-color: yellow;
+transform: translateX(0px);
+
+    }
+    to{
+background-color:red;
+transform: translateX(400px);
+    }
+}*/
+@keyframes animation2{
+    0%{
+        background-color:yellow;
+    }
+    30%{
+        background-color: red;
+    }
+    70%{
+        background-color: aqua;
+    }
+    100%{
+        background-color: green;
+    }
+}
+    </style>
+</head>
+<body>
+      <div>
+box1
+      </div>
+</body>
+</html>

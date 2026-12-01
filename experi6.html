@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Student Registration</title>
+<style>
+body{font-family:Arial,sans-serif;margin:28px;color:#20334d}form{max-width:560px;padding:22px;background:#f2f6fb;border-radius:12px}label{display:inline-block;margin:7px 0}input,select,textarea{padding:7px;margin:4px;border:1px solid #9aa9bb;border-radius:4px}button{padding:9px 15px;margin:8px 5px 0 0;background:#176b87;color:white;border:0;border-radius:5px}</style></head>
+<body>
+    <h1>Student Registration Form</h1>
+    <form>
+<label for="name">Full Name:</label><input id="name" name="name" type="text"><br>
+<label for="password">Password:</label>
+<input id="password" name="password" type="password">
+<br>
+<p>Gender: <label>
+    <input type="radio" name="gender" value="female">
+    Female</label> <label><input type="radio" name="gender" value="male">Male</label>
+</p>
+<p>Interests: <label>
+    <input type="checkbox" name="interest" value="coding">Coding</label> 
+    <label><input type="checkbox" name="interest" value="design">Design</label>
+</p>
+<label for="course">Course:</label><select id="course" name="course">
+    <option value="">Choose a course</option>
+    <option>CSE</option>
+    <option>IT</option><option>AI</option>
+</select>
+<br>
+<label for="comments">Comments:</label>
+<br>
+<textarea id="comments" name="comments" rows="3" cols="38"></textarea>
+<br>
+<button type="submit">Register</button>
+<button type="reset">Clear</button>
+</form>
+</body>
+</html>

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style> 
+        nav {
+            background-color: rgb(0,0,0);
+            padding: 2px;
+
+        }
+        ul{
+            margin: 0;
+            padding: 0;
+
+        }
+        li{
+            display: inline-block;
+            padding: 10px 15px;
+
+        }
+        a{
+            text-decoration:none;
+            color:white;
+
+        }
+        li:hover a {
+            color:black;
+        }
+        @media (max-width: 450px){
+            li{
+                display:block;
+                padding-left: 25px;
+                border-bottom : 2px solid black;
+
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="#">home</a></li>
+            <li><a href="#">services</a></li>
+            <li><a href="#">about</a></li>
+            <li><a href="#"> contact</a></li>
+        </ul>
+    </nav>
+</body>
+</html>
